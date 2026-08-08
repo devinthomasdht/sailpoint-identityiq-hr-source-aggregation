@@ -1,0 +1,6 @@
+employeeID,firstName,lastName,email,department,jobTitle,manager,hireDate,status,location,employeeType,costCenter,workPhone
+E10001,Maria,Sanchez,maria.sanchez@northfieldlogistics.com,Information Technology,IT Director,,2019-03-11,Active,Dallas TX,Full Time,CC100,214-555-0110
+E10002,James,Whitfield,james.whitfield@northfieldlogistics.com,Information Technology,IAM Engineer,E10001,2021-07-19,Active,Dallas TX,Full Time,CC100,214-555-0111
+E10003,Priya,Natarajan,priya.natarajan@northfieldlogistics.com,Finance,Accounts Payable Specialist,E10004,2020-01-06,Active,Remote,Full Time,CC200,214-555-0112
+E10004,Devon,Marsh,devon.marsh@northfieldlogistics.com,Finance,Finance Manager,E10001,2018-09-23,Active,Dallas TX,Full Time,CC200,214-555-0113
+E10005,Angela,Ferreira,angela.ferreira@northfieldlogistics.com,Human Resources,HR Coordinator,E10001,2017-05-02,Inactive,Austin TX,Part Time,CC300,214-555-0114
