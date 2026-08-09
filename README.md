@@ -39,48 +39,27 @@ New employee records need to flow into IdentityIQ from an authoritative HR sourc
 |09\_troubleshooting\_fix\_confirmed.png|Clean Test Successful result after the fix|
 |10\_identity\_cube\_verified\_complete.png|A fully populated Identity Cube showing all thirteen attributes for one test employee|
 
-## \### Screenshot Gallery
+### Screenshot Gallery
 
-## 
+![CSV raw data](screenshots/01_hr_source_csv_raw_data.png)
 
-## !\[CSV raw data](screenshots/01\_hr\_source\_csv\_raw\_data.png)
+![Application basic setup](screenshots/02_application_definition_basic_setup.png)
 
-## 
+![File connection configuration](screenshots/03_file_connection_configuration.png)
 
-## !\[Application basic setup](screenshots/02\_application\_definition\_basic\_setup.png)
+![Schema discovery, thirteen attributes](screenshots/04_schema_discovery_thirteen_attributes.png)
 
-## 
+![Preview, five test records](screenshots/05_preview_five_test_records.png)
 
-## !\[File connection configuration](screenshots/03\_file\_connection\_configuration.png)
+![Correlation attribute mapping](screenshots/06_correlation_attribute_mapping.png)
 
-## 
+![Account aggregation task success](screenshots/07_account_aggregation_task_success.png)
 
-## !\[Schema discovery, thirteen attributes](screenshots/04\_schema\_discovery\_thirteen\_attributes.png)
+![Aggregation error, troubleshooting](screenshots/08_aggregation_error_troubleshooting.png)
 
-## 
+![Troubleshooting fix confirmed](screenshots/09_troubleshooting_fix_confirmed.png)
 
-## !\[Preview, five test records](screenshots/05\_preview\_five\_test\_records.png)
-
-## 
-
-## !\[Correlation attribute mapping](screenshots/06\_correlation\_attribute\_mapping.png)
-
-## 
-
-## !\[Account aggregation task success](screenshots/07\_account\_aggregation\_task\_success.png)
-
-## 
-
-## !\[Aggregation error, troubleshooting](screenshots/08\_aggregation\_error\_troubleshooting.png)
-
-## 
-
-## !\[Troubleshooting fix confirmed](screenshots/09\_troubleshooting\_fix\_confirmed.png)
-
-## 
-
-## !\[Identity Cube verified complete](screenshots/10\_identity\_cube\_verified\_complete.png)
-
+![Identity Cube verified complete](screenshots/10_identity_cube_verified_complete.png)
 ## Troubleshooting
 
 Real configuration problems came up during this build, and working through them ended up being the most valuable part of the project.
