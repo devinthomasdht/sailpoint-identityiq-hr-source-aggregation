@@ -1,5 +1,7 @@
 # SailPoint IdentityIQ, Authoritative Source Configuration and Account Aggregation
 
+![Architecture](screenshots/00_architecture_diagram.png)
+
 ## Overview
 
 This project configures a CSV based HR source in SailPoint IdentityIQ as an authoritative identity source. It covers building a 13 attribute account schema, setting up account and manager correlation, running a full account aggregation, and verifying the resulting Identity Cubes against the original source data.
