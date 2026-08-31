@@ -28,58 +28,48 @@ New employee records need to flow into IdentityIQ from an authoritative HR sourc
 
 |File|What it shows|
 |-|-|
-|01\_hr\_source\_csv\_raw\_data.png|The source CSV file, thirteen columns, five test employees|
-|02\_application\_definition\_basic\_setup.png|New Application creation, type set to Delimited File, marked authoritative|
-|03\_file\_connection\_configuration.png|File path, parsing type, and delimiter settings|
-|04\_schema\_discovery\_thirteen\_attributes.png|Full schema pulled automatically from the CSV header row|
-|05\_preview\_five\_test\_records.png|Preview of all five employees reading correctly against the schema|
-|06\_correlation\_attribute\_mapping.png|Account correlation configuration, employeeID matched to a dedicated Employee ID identity attribute|
-|07\_account\_aggregation\_task\_success.png|Completed aggregation task, five accounts scanned, five identities created|
-|08\_aggregation\_error\_troubleshooting.png|The actual error hit during setup, a file not found exception|
-|09\_troubleshooting\_fix\_confirmed.png|Clean Test Successful result after the fix|
-|10\_identity\_cube\_verified\_complete.png|A fully populated Identity Cube showing all thirteen attributes for one test employee|
+|01_hr_source_csv_raw_data.png|The source CSV file, thirteen columns, five test employees|
+|02_application_definition_basic_setup.png|New Application creation, type set to Delimited File, marked authoritative|
+|03_file_connection_configuration.png|File path, parsing type, and delimiter settings|
+|04_schema_discovery_thirteen_attributes.png|Full schema pulled automatically from the CSV header row|
+|05_preview_five_test_records.png|Preview of all five employees reading correctly against the schema|
+|06_correlation_attribute_mapping.png|Account correlation configuration, employeeID matched to a dedicated Employee ID identity attribute|
+|07_account_aggregation_task_success.png|Completed aggregation task, five accounts scanned, five identities created|
+|08_aggregation_error_troubleshooting.png|The actual error hit during setup, a file not found exception|
+|09_troubleshooting_fix_confirmed.png|Clean Test Successful result after the fix|
+|10_identity_cube_verified_complete.png|A fully populated Identity Cube showing all thirteen attributes for one test employee|
 
-## \### Screenshot Gallery
+## Screenshot Gallery
 
-## 
+![CSV raw data](screenshots/01_hr_source_csv_raw_data.png)
+*The source CSV file, thirteen columns, five test employees*
 
-## !\[CSV raw data](screenshots/01\_hr\_source\_csv\_raw\_data.png)
+![Application basic setup](screenshots/02_application_definition_basic_setup.png)
+*New Application creation, type set to Delimited File, marked authoritative*
 
-## 
+![File connection configuration](screenshots/03_file_connection_configuration.png)
+*File path, parsing type, and delimiter settings*
 
-## !\[Application basic setup](screenshots/02\_application\_definition\_basic\_setup.png)
+![Schema discovery, thirteen attributes](screenshots/04_schema_discovery_thirteen_attributes.png)
+*Full schema pulled automatically from the CSV header row*
 
-## 
+![Preview, five test records](screenshots/05_preview_five_test_records.png)
+*Preview of all five employees reading correctly against the schema*
 
-## !\[File connection configuration](screenshots/03\_file\_connection\_configuration.png)
+![Correlation attribute mapping](screenshots/06_correlation_attribute_mapping.png)
+*Account correlation configuration, employeeID matched to a dedicated Employee ID identity attribute*
 
-## 
+![Account aggregation task success](screenshots/07_account_aggregation_task_success.png)
+*Completed aggregation task, five accounts scanned, five identities created*
 
-## !\[Schema discovery, thirteen attributes](screenshots/04\_schema\_discovery\_thirteen\_attributes.png)
+![Aggregation error, troubleshooting](screenshots/08_aggregation_error_troubleshooting.png)
+*The actual error hit during setup, a file not found exception*
 
-## 
+![Troubleshooting fix confirmed](screenshots/09_troubleshooting_fix_confirmed.png)
+*Clean Test Successful result after the fix*
 
-## !\[Preview, five test records](screenshots/05\_preview\_five\_test\_records.png)
-
-## 
-
-## !\[Correlation attribute mapping](screenshots/06\_correlation\_attribute\_mapping.png)
-
-## 
-
-## !\[Account aggregation task success](screenshots/07\_account\_aggregation\_task\_success.png)
-
-## 
-
-## !\[Aggregation error, troubleshooting](screenshots/08\_aggregation\_error\_troubleshooting.png)
-
-## 
-
-## !\[Troubleshooting fix confirmed](screenshots/09\_troubleshooting\_fix\_confirmed.png)
-
-## 
-
-## !\[Identity Cube verified complete](screenshots/10\_identity\_cube\_verified\_complete.png)
+![Identity Cube verified complete](screenshots/10_identity_cube_verified_complete.png)
+*A fully populated Identity Cube showing all thirteen attributes for one test employee*
 
 ## Troubleshooting
 
@@ -101,3 +91,6 @@ Configured SailPoint IdentityIQ authoritative source with custom 13 attribute sc
 
 This project made the difference between an authoritative source and a managed source concrete instead of theoretical. Building the correlation rule by hand, including having to create a missing identity attribute from scratch, showed how much of IdentityIQ's identity model has to be deliberately configured rather than assumed. The three troubleshooting issues, a hidden file extension, a delimiter field expecting a literal character, and a missing identity attribute, were all small on their own, but tracing each one back to its actual cause instead of guessing is the habit that separates configuration work from real engineering.
 
+## Resume Bullet
+
+Configured SailPoint IdentityIQ authoritative HR source with a custom 13 attribute schema and correlation rules, aggregating 5 test identities with full attribute mapping from a CSV based HR export. Resolved a file not found exception during initial aggregation testing and confirmed a clean, successful run afterward.
